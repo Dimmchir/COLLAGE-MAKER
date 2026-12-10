@@ -48,6 +48,8 @@ Collage Maker brings together image editing, text formatting, and precise elemen
 
 # Examples
 
+https://youtu.be/yfIDPS2NNQ0
+
 ### Vacation by the sea
 
 <img width="5205" height="3681" alt="1_High" src="https://github.com/user-attachments/assets/7533ae50-c7c6-4d13-a1e0-7c5d770f2980" />
